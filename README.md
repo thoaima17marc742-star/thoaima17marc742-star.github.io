@@ -23,6 +23,10 @@
 
 阅读 [eSIM 转实体卡超级详细教程](https://thoaima17marc742-star.github.io/esim-to-physical-sim-detailed-guide/)，从 eUICC、LPA、SM-DP+、EID 和 Profile 原理开始，逐步完成 Android + EasyEUICC 写卡、Profile 启用与切换，并了解 iPhone、电脑读卡器、CPE、热点、短信和故障排查。
 
+### 中国 eSIM 六塔交互景观
+
+打开 [中国 eSIM 六塔景观](https://thoaima17marc742-star.github.io/china-esim-six-tower-landscape/)，通过 Three.js 交互场景查看内地可用、香港 IP、香港号码短信、热点共享、在线交付和续费保号六个购买判断点。
+
 ## 主题关键词
 
 中国 eSIM、中国内地可用 eSIM、香港 eSIM 中国能用吗、中国 eSIM 测评、香港 IP eSIM、原生 IP eSIM、eSIM 热点共享、香港号码 eSIM、国际移动数据、旅行 eSIM。
