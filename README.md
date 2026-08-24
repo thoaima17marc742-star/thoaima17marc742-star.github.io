@@ -27,6 +27,10 @@
 
 打开 [中国 eSIM 六塔景观](https://thoaima17marc742-star.github.io/china-esim-six-tower-landscape/)，通过 Three.js 交互场景查看内地可用、香港 IP、香港号码短信、热点共享、在线交付和续费保号六个购买判断点。
 
+### 中国 eSIM Field Manuals
+
+进入 [中国 eSIM Field Manuals](https://thoaima17marc742-star.github.io/esim-field-manuals-showcase/)，点击三本编辑式手册，分别阅读中国内地可用 eSIM、香港 IP 与号码短信、热点共享与续费保号。
+
 ## 主题关键词
 
 中国 eSIM、中国内地可用 eSIM、香港 eSIM 中国能用吗、中国 eSIM 测评、香港 IP eSIM、原生 IP eSIM、eSIM 热点共享、香港号码 eSIM、国际移动数据、旅行 eSIM。
