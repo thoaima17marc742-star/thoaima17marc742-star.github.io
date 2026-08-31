@@ -1,0 +1,12 @@
+pages:
+  image: alpine:3.20
+  stage: deploy
+  script:
+    - mkdir -p public
+    - find . -mindepth 1 -maxdepth 1 ! -name public ! -name .git -exec cp -r {} public/ \;
+    - test -s public/index.html
+  artifacts:
+    paths:
+      - public
+  only:
+    - main
